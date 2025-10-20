@@ -1,0 +1,297 @@
+<details><summary>System Status Report</summary>
+
+```
+### WordPress Environment ###
+
+WordPress address (URL): [Redacted]
+Site address (URL): [Redacted]
+WC Version: 10.2.2
+Legacy REST API Package Version: The Legacy REST API plugin is not installed on this site.
+Action Scheduler Version: ✔ 3.9.3
+Log Directory Writable: ✔
+WP Version: 6.8.3
+WP Multisite: –
+WP Memory Limit: ❌ 40 MB - We recommend setting memory to at least 64MB. See: Increasing memory allocated to PHP
+WP Debug Mode: –
+WP Cron: –
+Language: en_GB
+External object cache: –
+
+### Server Environment ###
+
+Server Info: Apache
+Server Architecture: Linux 4.4.400-icpu-104 x86_64
+PHP Version: 8.1.33
+PHP Post Max Size: 64 MB
+PHP Time Limit: 50000
+PHP Max Input Vars: 5000
+cURL Version: 7.74.0
+OpenSSL/1.1.1w
+
+SUHOSIN Installed: –
+MySQL Version: 10.6.15-MariaDB-log
+Max Upload Size: 64 MB
+Default Timezone is UTC: ✔
+fsockopen/cURL: ✔
+SoapClient: ✔
+DOMDocument: ✔
+GZip: ✔
+Multibyte String: ✔
+Remote Post: ✔
+Remote Get: ✔
+
+### Database ###
+
+[REDACTED]
+
+### Post Type Counts ###
+
+aipkit_ai_form: 3
+aipkit_chatbot: 1
+astra-advanced-hook: 4
+attachment: 313
+custom_css: 1
+customize_changeset: 4
+elementor_library: 3
+elementor-hf: 1
+nav_menu_item: 17
+page: 14
+post: 2
+product: 15
+product_variation: 45
+revision: 486
+shop_coupon: 1
+shop_order_placehold: 2
+wp_font_face: 33
+wp_font_family: 12
+wp_global_styles: 5
+wp_navigation: 2
+wp_template_part: 2
+wpcode: 3
+wpforms: 3
+
+### Security ###
+
+Secure connection (HTTPS): ✔
+Hide errors from visitors: ✔
+
+### Active Plugins (35) ###
+
+Advanced Google reCAPTCHA: by WebFactory Ltd – 1.31
+Astra Pro: by Brainstorm Force – 4.11.10
+Starter Templates: by Brainstorm Force – 4.4.40
+CartFlows: by Brainstorm Force – 2.1.16
+Checkout Plugins - Stripe for WooCommerce: by Checkout Plugins – 1.11.2
+Click to Chat: by HoliThemes – 4.29
+Elementor: by Elementor.com – 3.32.4
+Facebook for WooCommerce: by Facebook – 3.5.12
+Flexible Shipping: by Octolize – 6.4.0
+Google for WooCommerce: by WooCommerce – 3.4.3
+AIP: Complete AI Toolkit for WordPress (formerly AI Power): by Senol Sahin – 2.3.43
+Ultimate Addons for Elementor Lite: by Brainstorm Force – 2.6.1
+Image Optimizer - Compress, Resize and Optimize Images: by Elementor.com – 1.6.8
+WPCode Lite: by WPCode – 2.3.0
+Navigation: by IONOS Group – 2.1.6
+Single Sign-On: by IONOS Group – 0.14.0
+Jetpack: by Automattic – 15.1.1
+LiteSpeed Cache: by LiteSpeed Technologies – 7.6.2
+Mailchimp for WooCommerce: by Mailchimp – 5.6
+Presto Player: by Presto Made
+Inc – 4.0.2
+
+ShiftNav - Responsive Mobile Menu: by Chris Mavricos
+SevenSpark – 1.8.2
+
+Simple Banner: by Ryan Petersen – 3.1.2
+Ultimate Kit ( Styler ) for WPForms: by Sushil Kumar – 3.8
+TikTok: by TikTok – 1.3.7
+Spectra: by Brainstorm Force – 2.19.15
+Custom Product tabs for WooCommerce: by Web Builder 143 – 1.5.2
+Advanced Shipment Tracking for WooCommerce: by zorem – 3.8.7
+Cart Abandonment Recovery for WooCommerce: by Brainstorm Force – 2.0.2
+WooCommerce.com Update Manager: by Automattic – 1.0.3
+WooPayments: by WooCommerce – 10.1.0
+WooCommerce Tax: by WooCommerce – 3.2.0
+WooCommerce: by Automattic – 10.2.2
+ShopLentor – WooCommerce Builder for Elementor & Gutenberg: by HasThemes – 3.2.5
+Yoast SEO: by Team Yoast – 26.1.1
+WPForms Lite: by WPForms – 1.9.8.2
+
+### Inactive Plugins (0) ###
+
+
+### Must Use Plugins (2) ###
+
+WooCommerce Analytics - Proxy Speed Module: by WooCommerce – 1.0.0
+WordPress automation by Installatron: by  –
+
+### Settings ###
+
+Legacy API Enabled: –
+Force SSL: –
+Currency: GBP (£)
+Currency Position: left
+Thousand Separator: ,
+Decimal Separator: .
+Number of Decimals: 2
+Taxonomies: Product Types: external (external)
+grouped (grouped)
+simple (simple)
+variable (variable)
+
+Taxonomies: Product Visibility: exclude-from-catalog (exclude-from-catalog)
+exclude-from-search (exclude-from-search)
+featured (featured)
+outofstock (outofstock)
+rated-1 (rated-1)
+rated-2 (rated-2)
+rated-3 (rated-3)
+rated-4 (rated-4)
+rated-5 (rated-5)
+
+Connected to WooCommerce.com: ✔
+Enforce Approved Product Download Directories: ✔
+HPOS feature enabled: ✔
+Order datastore: Automattic\WooCommerce\Internal\DataStores\Orders\OrdersTableDataStore
+HPOS data sync enabled: –
+Enabled Features: analytics
+marketplace
+order_attribution
+site_visibility_badge
+remote_logging
+email_improvements
+blueprint
+point_of_sale
+custom_order_tables
+
+
+### Logging ###
+
+Enabled: ✔
+Handler: Automattic\WooCommerce\Internal\Admin\Logging\LogHandlerFileV2
+Retention period: 30 days
+Level threshold: –
+Log directory size: 2 MB
+
+### WC Pages ###
+
+Shop base: #1950 - /shop/
+Basket: #12 - /cart/ -  Contains the [woocommerce_cart] shortcode
+Checkout: #1951 - /checkout/ -  Contains the [woocommerce_checkout] shortcode
+My account: #1952 - /my-account/ -  Contains the [woocommerce_my_account] shortcode
+Terms and conditions: #2354 - /terms-conditions/
+
+### Theme ###
+
+Name: Astra
+Version: 4.11.13
+Author URL: https://wpastra.com/about/?utm_source=theme_preview&utm_medium=author_link&utm_campaign=astra_theme
+Child Theme: ❌ – If you are modifying WooCommerce on a parent theme that you did not build
+personally we recommend using a child theme. See: How to create a child theme
+
+Theme type: Classic theme
+WooCommerce Support: ✔
+
+### Templates ###
+
+Overrides: –
+
+### WooPayments ###
+
+Version: 10.1.0
+Connected to WPCOM: Yes
+WPCOM Blog ID: 237087001
+Account ID: acct_1QJILM2HzGp5TB1V
+Payment Gateway: Enabled
+Test Mode: Disabled
+Enabled APMs: card
+WooPay: Not eligible
+Apple Pay / Google Pay: Enabled (product,cart,checkout)
+Fraud Protection Level: basic
+Multi-currency: Enabled
+Auth and Capture: Disabled
+Documents: Enabled
+Logging: Disabled
+
+### Admin ###
+
+Enabled Features: activity-panels
+analytics
+product-block-editor
+coupons
+core-profiler
+customize-store
+customer-effort-score-tracks
+import-products-task
+experimental-fashion-sample-products
+shipping-smart-defaults
+shipping-setting-tour
+homescreen
+marketing
+mobile-app-banner
+onboarding
+onboarding-tasks
+pattern-toolkit-full-composability
+product-custom-fields
+remote-inbox-notifications
+remote-free-extensions
+payment-gateway-suggestions
+printful
+shipping-label-banner
+subscriptions
+store-alerts
+transient-notices
+woo-mobile-welcome
+wc-pay-promotion
+wc-pay-welcome-page
+launch-your-store
+
+Disabled Features: product-data-views
+experimental-blocks
+experimental-iapi-mini-cart
+experimental-iapi-runtime
+coming-soon-newsletter-template
+minified-js
+product-pre-publish-modal
+settings
+async-product-editor-category-field
+product-editor-template-system
+use-wp-horizon
+experimental-wc-rest-api
+
+Daily Cron: ❌ Not scheduled
+Options: ✔
+Notes: 113
+Onboarding: completed
+
+### Google for WooCommerce ###
+
+Products API Pull: ✔ Enabled
+Products MC Push: ✔ Enabled
+Coupons API Pull: ✔ Enabled
+Coupons MC Push: ✔ Enabled
+Shipping API Pull: ✔ Enabled
+Shipping MC Push: ✔ Enabled
+Settings API Pull: ✔ Enabled
+Settings MC Push: ✔ Enabled
+
+### Action Scheduler ###
+
+Complete: 10,135
+Oldest: 2025-09-19 13:51:16 +0100
+Newest: 2025-10-20 13:42:43 +0100
+
+Failed: 179
+Oldest: 2024-09-17 10:56:31 +0100
+Newest: 2025-10-20 12:52:30 +0100
+
+Pending: 33
+Oldest: 2025-10-20 13:42:28 +0100
+Newest: 2025-11-04 03:06:17 +0000
+
+
+### Status report information ###
+
+Generated at: 2025-10-20 13:44:42 +01:00
+```
+</details>
